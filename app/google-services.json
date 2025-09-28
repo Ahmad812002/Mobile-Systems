@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295722453023",
+    "project_id": "fithaven-408ea",
+    "storage_bucket": "fithaven-408ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295722453023:android:7046ce4dcee725bb3bed2a",
+        "android_client_info": {
+          "package_name": "com.example.fithaven"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDNcJxoPcAGxbgyJAXYFcUSAaRksgdEKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
